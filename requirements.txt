@@ -1,0 +1,29 @@
+# LangGraph and LangChain
+langgraph
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+
+# Embeddings and vector search
+sentence-transformers
+faiss-cpu
+
+# News, filings and financial data
+tavily-python
+yfinance
+requests
+beautifulsoup4
+pypdf
+
+# Data handling and reports
+pandas
+pydantic
+markdown-pdf
+
+# Environment variables
+python-dotenv
+# Web interface
+fastapi
+uvicorn

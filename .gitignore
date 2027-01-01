@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# downloaded and generated files
+filings/
+reports/
+finsight.db
+workflow.png
